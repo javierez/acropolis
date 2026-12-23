@@ -1,0 +1,7 @@
+.backups-*.json
+scratchpad
+.env.local.bak
+# Lo ignora git, pero la imagen del generador lo necesita (template-version.ts)
+!scripts/generate-site/.template-version
+# Lo ignora git (*.jpg), pero cada web copia las fotos de serie de sus tarjetas de portada
+!public/categories/*.jpg
